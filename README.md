@@ -19,12 +19,12 @@ Automate validation of Swag Labs login flows to ensure functionality behaves as 
 
 | Pasta/Arquivo          | Descrição                          |
 |------------------------|------------------------------------|
-| `config/`              | Arquivos de configuração do projeto|
+| `config/`              | Project configuration files|
 | `pages/`               | Page Objects do Playwright         |
-| `reports/html/`        | Relatórios HTML gerados           |
-| `tests/`               | Casos de teste automatizados       |
-| `utils/`               | Utilitários e helpers             |
-| `requirements.txt`     | Dependências do projeto           |
+| `reports/html/`        | Generated HTML reports           |
+| `tests/`               | Automated test cases       |
+| `utils/`               | Utilities and helpers             |
+| `requirements.txt`     | Project dependencies         |
 
 ```
 ## Prerequisites

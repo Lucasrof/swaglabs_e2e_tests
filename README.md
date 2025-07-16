@@ -1,8 +1,6 @@
 ```markdown
-# SwagLabs E2E Tests
 
-[![pytest](https://img.shields.io/badge/tested%20with-pytest-blue.svg)](https://docs.pytest.org/)
-[![playwright](https://img.shields.io/badge/built%20with-Playwright-blueviolet.svg)](https://playwright.dev/)
+# SwagLabs E2E Tests
 
 End-to-end (E2E) test automation project for Swag Labs, focused on QA validations of login functionality.
 
@@ -11,11 +9,22 @@ Automate validation of Swag Labs login flows to ensure functionality behaves as 
 
 ## Technologies
 - **Language**: Python 3.8+
-- **Test Framework**: Playwright
+- **Test Framework**: Pytest, Playwright
 - **Package Manager**: pip
 - **Version Control**: Git/GitLab
 
 ```
+
+### Estrutura do Projeto:
+
+| Pasta/Arquivo          | Descrição                          |
+|------------------------|------------------------------------|
+| `config/`              | Arquivos de configuração do projeto|
+| `pages/`               | Page Objects do Playwright         |
+| `reports/html/`        | Relatórios HTML gerados           |
+| `tests/`               | Casos de teste automatizados       |
+| `utils/`               | Utilitários e helpers             |
+| `requirements.txt`     | Dependências do projeto           |
 
 ```
 ## Prerequisites
@@ -28,12 +37,12 @@ Automate validation of Swag Labs login flows to ensure functionality behaves as 
    ```bash
    git clone https://gitlab.com/lucasrof7/swaglabs_e2e_tests.git
    cd swaglabs_e2e_tests
-   ```
+   
 
 2. Install dependencies:
    ```bash
    pip install -r requirements.txt
-   ```
+ 
 
 3. Configure environment (optional):
    ```bash
@@ -44,6 +53,7 @@ Automate validation of Swag Labs login flows to ensure functionality behaves as 
 ## Test Cases
 ### 1. Successful Login
 **File**: `tests/test_login.py`  
+
 **Scenario**:
 - Access login page
 - Enter valid credentials (standard_user/secret_sauce)
@@ -51,6 +61,7 @@ Automate validation of Swag Labs login flows to ensure functionality behaves as 
 
 ### 2. Failed Login
 **File**: `tests/test_login02.py`  
+
 **Scenario**:
 - Access login page
 - Enter invalid credentials
@@ -64,7 +75,7 @@ python -m pytest
 
 Run specific test:
 ```bash
-python -m pytest tests/test_login.py
+python -m pytest tests/(name_test).py
 ```
 
 Generate HTML report (after execution):
@@ -98,10 +109,8 @@ Test results are automatically generated in:
    git push origin feature/new-test
    ```
 
-4. Create Merge Request for review
-
 ## Contact
 For questions or suggestions, please contact:
 - **QA Engineer**: Lucas Rosa
 - **Email**: lucasrof7@gmail.com
-```
+

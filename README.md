@@ -15,7 +15,7 @@ Automate validation of Swag Labs login flows to ensure functionality behaves as 
 
 ```
 
-### Estrutura do Projeto:
+### Project Structure:
 
 | Pasta/Arquivo          | Descrição                          |
 |------------------------|------------------------------------|

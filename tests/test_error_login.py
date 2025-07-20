@@ -13,4 +13,4 @@ def test_login_error_authenticator(page: Page):
     login_page = LoginPage(page)
     login_page.navigate(config["base_url"])
     login_page.login(config["credentials"]["username2"], config["credentials"]["password2"])
-    expect(page.get_by_text("Epic sadface")).to_be_visible
+    expect(page).not_to_have_url("https://www.saucedemo.com/inventory.html")
